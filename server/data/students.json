@@ -1,0 +1,42 @@
+[
+  {
+    "student_no": "DEMO-2026-001",
+    "name": "甲同学",
+    "class_name": "公开演示班"
+  },
+  {
+    "student_no": "DEMO-2026-002",
+    "name": "乙同学",
+    "class_name": "公开演示班"
+  },
+  {
+    "student_no": "DEMO-2026-003",
+    "name": "丙同学",
+    "class_name": "公开演示班"
+  },
+  {
+    "student_no": "DEMO-2026-004",
+    "name": "丁同学",
+    "class_name": "公开演示班"
+  },
+  {
+    "student_no": "DEMO-2026-005",
+    "name": "戊同学",
+    "class_name": "公开演示班"
+  },
+  {
+    "student_no": "DEMO-2026-006",
+    "name": "己同学",
+    "class_name": "公开演示班"
+  },
+  {
+    "student_no": "DEMO-2026-007",
+    "name": "庚同学",
+    "class_name": "公开演示班"
+  },
+  {
+    "student_no": "DEMO-2026-008",
+    "name": "辛同学",
+    "class_name": "公开演示班"
+  }
+]
